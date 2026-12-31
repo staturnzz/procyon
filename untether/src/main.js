@@ -186,7 +186,7 @@ function load_daemons() {
     killall("SpringBoard");
     killall("installd");
 
-    launchctl("unload", "/System/Lisbrary/NanoLaunchDaemons");
+    launchctl("unload", "/System/Library/NanoLaunchDaemons");
     launchctl("load", "/System/Library/NanoLaunchDaemons");
     launchctl("load", "/System/Library/LaunchDaemons");
 
@@ -197,7 +197,7 @@ function load_daemons() {
         done;
         
         ls /etc/rc.d | while read item;
-            do /etc/rc.d/$a;
+            do /etc/rc.d/$item;
         done;
     `]);
 }
